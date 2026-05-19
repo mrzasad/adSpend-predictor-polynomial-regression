@@ -39,3 +39,9 @@ The model captures the non‑linear, diminishing‑returns effect of media spend
    ```bash
    git clone https://github.com/<your‑username>/advertising-sales-predictor.git
    cd advertising-sales-predictor
+
+
+   <img width="1802" height="721" alt="Screenshot 2026-05-18 053233" src="https://github.com/user-attachments/assets/bec48404-8b08-49c2-a1f2-5b23e8371fa8" />
+<img width="1747" height="762" alt="Screenshot 2026-05-18 053615" src="https://github.com/user-attachments/assets/75674135-f3be-45be-8310-81481551742a" />
+<img width="1747" height="686" alt="Screenshot 2026-05-18 053550" src="https://github.com/user-attachments/assets/c9a6f0df-363a-49ea-aacd-070d9080d751" />
+
